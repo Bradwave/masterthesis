@@ -1,5 +1,6 @@
-# Master's Thesis Presentation
+# Trasformata di Gabor e principi di indeterminazione
 
-Presentation (in Italian) of my master's thesis.
+Presentazione della tesi di laurea magistrale in Matematica (*Trasformata di Gabor e principi di indeterminazione: aspetti teorici e visualizzazioni grafiche*), Università degli Studi di Torino — Relatore: Prof. Paolo Boggiatto.
 
-Available at [bradwave.github.io/masterthesis](https://bradwave.github.io/masterthesis/).
+- Presentazione: [bradwave.github.io/masterthesis](https://bradwave.github.io/masterthesis/)
+- Applicazione di accompagnamento sulla trasformata di Gabor: [bradwave.github.io/gabor](https://bradwave.github.io/gabor/) ([repository](https://github.com/Bradwave/gabor))
