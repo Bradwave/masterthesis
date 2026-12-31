@@ -222,7 +222,7 @@ let presentationController = new function () {
         setTimeout(() => {
             slides[currentSlideIndex].scrollIntoView({
                 behavior: 'smooth',
-                block: 'center'
+                block: slides[currentSlideIndex].offsetHeight > window.innerHeight ? 'start' : 'center'
             });
         }, 0);
     }
