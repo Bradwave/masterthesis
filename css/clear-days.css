@@ -821,13 +821,11 @@ div.proof.ending-formula::after {
     3. Phones
 =============================== */
 
-/* A long formula scrolls on its own, the page does not */
+/* A formula is never wider than the page: see fitFormulas in index.html */
 
 mjx-container[display="true"] {
     min-width: 0 !important;
     max-width: 100%;
-    overflow-x: auto;
-    overflow-y: hidden;
 }
 
 @media (max-width: 768px), (orientation: portrait), (hover: none) {
