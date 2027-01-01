@@ -882,6 +882,11 @@ mjx-container[display="true"] {
 }
 
 @media (max-width: 768px) {
+    /* The spectrograms with two windows, half as wide as the page on a desktop */
+    .slide img[src*="jpg/two-windows"] {
+        width: 95%;
+    }
+
     .page-content {
         padding: 40px 14px;
         overflow-wrap: break-word;
