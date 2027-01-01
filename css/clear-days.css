@@ -47,6 +47,7 @@
     --def-orange-rgb: 253, 139, 40;
     --label: #555555;
     --shade: #00000030;
+    --canvas-shade: var(--shade);
     color-scheme: light;
 }
 
@@ -57,9 +58,11 @@
     --secondary: #dcdcdc;
     --accent: #3b9df2;
     --thm-blue: #3b9df2;
+    --thm-blue-rgb: 59, 157, 242;
     --dark-grey: #dcdcdc;
     --label: #a5a5a5;
     --shade: #000000;
+    --canvas-shade: rgba(0, 0, 0, 0.18);
     color-scheme: dark;
 }
 
@@ -401,12 +404,12 @@ canvas.plot:focus {
 
 canvas.plot.main:focus {
     transform: translate(0px, -2px);
-    box-shadow: 0 0 20px var(--shade);
+    box-shadow: 0 0 20px var(--canvas-shade);
 }
 
 canvas.focused {
     /* transform: translate(0px, -2px); */
-    box-shadow: 0 0 20px var(--shade);
+    box-shadow: 0 0 20px var(--canvas-shade);
 }
 
 /* */
@@ -671,8 +674,9 @@ input.input-box:active {
     border-color: var(--thm-blue);
 }
 
+input.input-box:focus,
 input.input-box:hover {
-    border-color: #3494e8;
+    border-color: var(--accent);
 }
 
 /* Hides arrows of input box */
@@ -881,9 +885,28 @@ mjx-container[display="true"] {
     }
 }
 
+/* -- Two-window spectrogram figures -- */
+
+img.two-windows-figure.signal {
+    width: 85%;
+}
+
+img.two-windows-figure.window {
+    width: 45%;
+}
+
+img.two-windows-figure.spectrogram {
+    width: 75%;
+}
+
+img.two-windows-figure.combined {
+    width: 58%;
+}
+
 @media (max-width: 768px) {
     /* The spectrograms with two windows, half as wide as the page on a desktop */
-    .slide img[src*="jpg/two-windows"] {
+    img.two-windows-figure.spectrogram,
+    img.two-windows-figure.combined {
         width: 95%;
     }
 
